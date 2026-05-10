@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Alexey
 
-<!--
-**GuppyTheCat/GuppyTheCat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Head of Software Development Department at Miran Datacenter.
 
-Here are some ideas to get you started:
+I build fullstack applications with **TypeScript** and **Python**. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In the JavaScript ecosystem, I mostly work with **Vue 3**, **Nuxt**, **PrimeVue** and **Tailwind CSS** for frontend and fullstack development.
+
+I also have strong experience building **Telegram bots** and some experience with **Telegram Mini Apps**.
+
+## What I'm Interested In
+
+- Linux, shell utilities, CLI and TUI tools
+- AI-assisted development and developer tooling
+- Personal knowledge management
+- Open-source and self-hosted applications
+
+## My Primary Stack
+
+- **Languages:** TypeScript, Python
+- **Frontend:** Vue 3, Nuxt, Tailwind CSS
+- **Backend:** Python, Node.js, Telegram Bot API
+- **Platforms:** Linux, Docker
+- **Databases:** PostgreSQL, MariaDB, SQLite
+- **Tools:** Cursor, Obsidian
+
+## Personal Setup
+
+I love Linux and enjoy exploring command-line and terminal-based tools.  
+Personally, I use **Omarchy**, based on **Arch Linux**.
+
+## Knowledge Management
+
+I have a strong interest in personal knowledge management.  
+I used Notion for a long time, but now I'm fully into **Obsidian**. 
+I enjoy the flexibility it provides and love tweaking it to fit my workflow.
+
+## AI-Assisted Development
+
+I use **Cursor** extensively and I'm interested in the broader ecosystem of **AI-assisted development** tools.
+
+I'm trying to use AI responsibly: getting the benefits from it while avoiding the major mistakes commonly associated with vibe-coding.
